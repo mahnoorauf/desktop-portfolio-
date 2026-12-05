@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mahnoor's Desktop</title>
+  <meta name="description" content="Mahnoor Rauf's personal website, a desktop you can poke around in." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐱</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Wallpaper (hand-drawn SVG waves) -->
+  <svg class="wallpaper" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e7d9e3"/>
+        <stop offset=".35" stop-color="#9fc6ef"/>
+        <stop offset=".7" stop-color="#3b82d6"/>
+        <stop offset="1" stop-color="#1f5fbf"/>
+      </linearGradient>
+      <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#f6c16a"/><stop offset=".5" stop-color="#f7a72e"/><stop offset="1" stop-color="#f39a1f"/>
+      </linearGradient>
+      <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#e8845a"/><stop offset=".6" stop-color="#f27b2a"/><stop offset="1" stop-color="#ee6a2c"/>
+      </linearGradient>
+      <linearGradient id="w3" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#c9556a"/><stop offset=".5" stop-color="#e8584a"/><stop offset="1" stop-color="#e2493f"/>
+      </linearGradient>
+      <linearGradient id="w4" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#8a3c7d"/><stop offset=".6" stop-color="#c2405e"/><stop offset="1" stop-color="#b8354f"/>
+      </linearGradient>
+      <linearGradient id="w5" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#3d2a6b"/><stop offset=".6" stop-color="#6b2f6e"/><stop offset="1" stop-color="#7a2d5e"/>
+      </linearGradient>
+    </defs>
+    <rect width="1440" height="900" fill="url(#sky)"/>
+    <path d="M0 250 C 260 140, 520 330, 820 220 S 1260 120, 1440 200 L1440 900 L0 900Z" fill="url(#w1)"/>
+    <path d="M0 360 C 300 270, 560 430, 900 330 S 1280 300, 1440 350 L1440 900 L0 900Z" fill="url(#w2)"/>
+    <path d="M0 500 C 280 400, 620 560, 940 470 S 1300 430, 1440 480 L1440 900 L0 900Z" fill="url(#w3)"/>
+    <path d="M0 640 C 320 560, 640 700, 980 610 S 1320 580, 1440 620 L1440 900 L0 900Z" fill="url(#w4)"/>
+    <path d="M0 770 C 340 700, 700 820, 1020 750 S 1340 720, 1440 760 L1440 900 L0 900Z" fill="url(#w5)"/>
+  </svg>
+
+  <!-- Menu bar -->
+  <header class="menubar">
+    <div class="menubar-left">
+      <button class="menu-logo" id="logoBtn" aria-label="About this site">
+        <svg viewBox="0 0 24 24" width="15" height="15"><path fill="currentColor" d="M4 3l4.2 4.2A10 10 0 0 1 12 6.5c1.3 0 2.6.25 3.8.7L20 3v7.5a8 8 0 1 1-16 0V3zm5 10.2a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm6 0a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm-3 2.6l1.2-1.1h-2.4L12 15.8z"/></svg>
+      </button>
+      <span class="menu-app">Finder</span>
+      <span class="menu-item">File</span>
+      <span class="menu-item">Edit</span>
+      <span class="menu-item">View</span>
+      <span class="menu-item" id="goMenu">Go</span>
+      <span class="menu-item" id="helpMenu">Help</span>
+    </div>
+    <div class="menubar-right">
+      <svg class="menu-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span id="clock">—</span>
+    </div>
+  </header>
+
+  <!-- Desktop icons (rendered by app.js) -->
+  <main class="desktop" id="desktop">
+    <div class="desktop-icons" id="desktopIcons"></div>
+  </main>
+
+  <!-- Windows get added here -->
+  <div id="windows"></div>
+
+  <!-- Dock -->
+  <nav class="dock" id="dock" aria-label="Dock"></nav>
+
+  <noscript><p style="position:fixed;top:40px;left:20px;background:#fff;padding:12px;border-radius:8px">This desktop needs JavaScript. You can still grab my <a href="assets/Mahnoor_Rauf_Resume.pdf">resume</a>.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
