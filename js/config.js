@@ -31,10 +31,10 @@ window.SITE = {
       items: [
         {
           name: "PhishGuard AI.txt", type: "text",
-          body: `<p>A fine-tuned <b>DistilBERT</b> phishing-email classifier trained on 18K+ emails. <b>F1 0.84, AUC 0.95.</b></p>
-                 <p>The best part wasn't the score. The model was quietly cheating at first (shortcut learning / data leakage), so I tracked it down, fixed the data, and kept the honest numbers.</p>
-                 <p class="tags">NLP · Transformers · Cybersecurity · Streamlit</p>`,
-          link: "{github}"
+          body: `<p>A phishing detector for emails and URLs trained on ~17K de-duplicated emails. The best model (TF-IDF + Logistic Regression) reaches <b>F1 0.84, AUC 0.95</b>, with an optional fine-tuned <b>DistilBERT</b>.</p>
+                 <p>The best part wasn't the score. The models were quietly cheating at first: 4.6% of emails leaked between train and test, and they learned to spot the <i>source corpus</i> instead of phishing. I fixed both and kept the honest numbers.</p>
+                 <p class="tags">NLP · scikit-learn · Transformers · Cybersecurity · Streamlit</p>`,
+          link: "https://github.com/mahnoorauf/phishguard-ai"
         },
         {
           name: "Drug-Disease KG.txt", type: "text",
@@ -53,13 +53,13 @@ window.SITE = {
           name: "Job Market Analyzer.txt", type: "text",
           body: `<p><b>Pakistan Job Market Analyzer</b>: a Random Forest model plus <b>Llama 3.1 (via Groq)</b> for insights into Pakistan's job market, wrapped in a Streamlit app.</p>
                  <p class="tags">ML · LLMs · Groq · Streamlit</p>`,
-          link: "{github}"
+          link: "https://github.com/mahnoorauf/Pakistan-Job-Market-Analyzer"
         },
         {
           name: "DocCluster AI.txt", type: "text",
           body: `<p>Upload a pile of PDFs and they sort themselves. Sentence-transformer embeddings and <b>K-Means</b> group documents by meaning.</p>
                  <p class="tags">Unsupervised ML · Embeddings · Data Mining</p>`,
-          link: "{github}"
+          link: "https://github.com/mahnoorauf/doccluster-ai"
         },
         {
           name: "Marketing Data Warehouse.txt", type: "text",
